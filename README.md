@@ -269,7 +269,7 @@ If you use this benchmark in your research, please cite:
 @misc{obadiah2025brats2020unet,
   author       = {Louis Adamu Obadiah},
   title        = {A Reproducible Benchmark of U-Net Variants for Multimodal Brain Tumour Segmentation on BraTS 2020},
-  year         = {2025},
+  year         = {2026},
   publisher    = {GitHub},
   url          = {https://github.com/lobadiah/brats2020-unet-benchmark}
 }
