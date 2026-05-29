@@ -1,0 +1,59 @@
+# Data — never commit raw NIfTI volumes or large archives
+*.nii
+*.nii.gz
+*.zip
+brats2020/
+/content/
+
+# Kaggle credentials
+kaggle.json
+*.json
+
+# Model weights and checkpoints
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+saved_models/
+
+# Split cache (large NumPy archive, re-generated from fixed seed)
+split_cache.npz
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environments
+.env
+.venv
+venv/
+env/
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp outputs
+*.log
+environment.txt
